@@ -122,3 +122,6 @@
   .affil li{grid-template-columns:38px 1fr; gap:10px}
   .affil-logo img{max-width:36px; max-height:34px}
 }
+
+/* Second name under the main name (Chinese page: 张博翼 / Boyi Zhang), as on yinmingyue.netlify.app/zh/ */
+.hero-alt{display:block; font-size:1.05rem; font-weight:400; letter-spacing:.02em; color:var(--muted); margin-top:.35rem}

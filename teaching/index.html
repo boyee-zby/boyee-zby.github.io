@@ -17,19 +17,24 @@
 <link rel="stylesheet" href="/css/home.css">
 <link rel="canonical" href="https://boyee-zby.github.io/teaching/">
 <meta property="og:url" content="https://boyee-zby.github.io/teaching/">
+<link rel="alternate" hreflang="en" href="https://boyee-zby.github.io/teaching/">
+<link rel="alternate" hreflang="zh-Hans" href="https://boyee-zby.github.io/zh/teaching/">
+<link rel="alternate" hreflang="x-default" href="https://boyee-zby.github.io/teaching/">
+<meta property="og:locale" content="en_GB">
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Boyi Zhang">
 <meta property="og:title" content="Teaching | Boyi Zhang">
 <meta property="og:description" content="Teaching — Boyi Zhang, PhD Candidate at the Institute of Cardiology and Sports Medicine, German Sport University Cologne.">
 <meta property="og:image" content="https://boyee-zby.github.io/img/boyi-profile.jpg">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Boyi Zhang","url":"https://boyee-zby.github.io/","image":"https://boyee-zby.github.io/img/boyi-profile.jpg","email":"mailto:boyi.zhang@stud.dshs-koeln.de","jobTitle":"PhD Candidate","affiliation":{"@type":"Organization","name":"German Sport University Cologne"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Shanghai Jiao Tong University"},{"@type":"CollegeOrUniversity","name":"Shanghai University of Sport"}],"sameAs":["https://orcid.org/0000-0001-8418-2275","https://scholar.google.com/citations?user=kvJrtD0AAAAJ&hl=en","https://www.researchgate.net/profile/Boyi-Zhang-6/research","https://fis.dshs-koeln.de/en/persons/boyi-zhang/"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Boyi Zhang","alternateName":["张博翼"],"url":"https://boyee-zby.github.io/","image":"https://boyee-zby.github.io/img/boyi-profile.jpg","email":"mailto:boyi.zhang@stud.dshs-koeln.de","jobTitle":"PhD Candidate","affiliation":{"@type":"Organization","name":"German Sport University Cologne"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Shanghai Jiao Tong University"},{"@type":"CollegeOrUniversity","name":"Shanghai University of Sport"}],"sameAs":["https://orcid.org/0000-0001-8418-2275","https://scholar.google.com/citations?user=kvJrtD0AAAAJ&hl=en","https://www.researchgate.net/profile/Boyi-Zhang-6/research","https://fis.dshs-koeln.de/en/persons/boyi-zhang/"]}</script>
 </head>
-<body>
+<body id="top">
 
 <div class="nav">
   <div class="wrap nav-inner">
     <a class="brand" href="/" title="Home">Boyi Zhang</a>
+    <div class="lang-sw" role="group" aria-label="Language / 语言"><a href="/teaching/" lang="en" aria-current="page">EN</a><a href="/zh/teaching/" lang="zh-Hans">中文</a></div>
     <button type="button" class="nav-toggle-btn" id="nav-toggle-btn" aria-label="Toggle navigation" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
@@ -81,7 +86,9 @@
 </main>
 </div>
 
-<footer class="site-footer"><div class="wrap">© Copyright 2026 Boyi Zhang · <a href="/blog/">Blog</a></div></footer>
+<footer class="site-footer"><div class="wrap"><span>© Copyright 2026 Boyi Zhang · <a href="/blog/">Blog</a></span><a class="to-top-link" href="#top">Back to top</a></div></footer>
+
+<a class="to-top" id="to-top" href="#top" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg></a>
 
 <script>
 // Reading progress bar under the menu (as on richrobe.github.io).
@@ -91,6 +98,13 @@
     var h = document.documentElement.scrollHeight - window.innerHeight;
     bar.style.width = (h > 0 ? Math.min(100, window.scrollY / h * 100) : 0) + '%';
   }
+  // Round "back to top" button (as on richrobe.github.io): shows after scrolling.
+  var top = document.getElementById('to-top');
+  var old = update;
+  update = function () { old(); top.classList.toggle('show', window.scrollY > 500); };
+  document.querySelectorAll('a[href="#top"]').forEach(function (a) {
+    a.addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
+  });
   window.addEventListener('scroll', update, { passive: true });
   window.addEventListener('resize', update);
   update();

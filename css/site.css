@@ -272,3 +272,37 @@ footer a{color:var(--accent-ink); text-decoration:none}
 .progress{position:fixed; top:62px; left:0; right:0; height:4px; z-index:19; pointer-events:none}
 .progress span{display:block; height:100%; width:0; background:var(--accent); transition:width .08s linear}
 @media(max-width:620px){ .progress{top:56px} }
+
+/* ---- EN | 中文 language switch (after yinmingyue.netlify.app) ---- */
+.nav-links{order:2}
+.lang-sw{order:3; display:flex; gap:.15rem; padding-left:1rem; border-left:1px solid var(--line); font-size:.82rem; flex-shrink:0}
+.nav-toggle-btn{order:4}
+.lang-sw a{padding:.28rem .5rem; border-radius:6px; text-decoration:none; color:var(--muted); line-height:1.3}
+.lang-sw a:hover{color:var(--accent-ink)}
+.lang-sw a[aria-current]{background:var(--accent); color:#fff; font-weight:600}
+@media(min-width:721px){ .nav-inner{gap:1.6rem} .nav-links{gap:1.1rem; font-size:.95rem} }
+@media(max-width:720px){
+  .lang-sw{margin-left:auto; border-left:0; padding-left:0}
+  .nav-toggle-btn{margin-left:.9rem}
+  .nav.open .lang-sw a{color:#fff}
+  .nav.open .lang-sw a[aria-current]{background:#fff; color:var(--accent-ink)}
+}
+
+/* Chinese pages: Jost for Latin text, then a CJK system font. */
+html[lang="zh-Hans"]{
+  --sans:"Jost","PingFang SC","Hiragino Sans GB","Noto Sans SC","Source Han Sans SC","Microsoft YaHei",sans-serif;
+  --mono:var(--sans);
+}
+html[lang="zh-Hans"] body{line-height:1.75}
+
+/* ---- Back to top: round floating button (richrobe.github.io) and a footer link (yinmingyue.netlify.app) ---- */
+.site-footer .wrap{display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap}
+.to-top-link{color:inherit; text-underline-offset:4px}
+.to-top{position:fixed; right:24px; bottom:24px; z-index:30; width:44px; height:44px; border-radius:50%;
+  display:flex; align-items:center; justify-content:center; background:rgba(110,116,118,.85); color:#fff;
+  box-shadow:0 4px 14px rgba(0,0,0,.18); opacity:0; visibility:hidden; transform:translateY(8px);
+  transition:opacity .25s ease, transform .25s ease, background .2s ease, visibility .25s}
+.to-top.show{opacity:1; visibility:visible; transform:none}
+.to-top:hover, .to-top:focus-visible{background:var(--accent)}
+@media(max-width:620px){ .to-top{right:16px; bottom:16px; width:40px; height:40px} }
+@media print{ .to-top{display:none} }

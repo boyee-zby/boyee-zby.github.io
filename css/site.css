@@ -244,3 +244,31 @@ footer a{color:var(--accent-ink); text-decoration:none}
 
   footer{padding:1.6rem 18px 2.4rem}
 }
+
+/* ---- single-column layout (richrobe.github.io style, 2026-12) ----
+   The profile sidebar is gone; one centred reading column on every page. */
+.wrap{max-width:920px}
+.layout{display:block}
+.content{padding-bottom:2rem}
+
+/* ---- Robert Richer / al-folio style details (2026-12) ---- */
+.nav{background:rgba(255,255,255,.94)}
+.nav-links{margin-left:auto; gap:1.25rem; font-size:.98rem}
+.nav-links a{color:var(--ink); font-weight:400}
+.nav-links a.active{color:var(--accent-ink); font-weight:500}
+.brand-home{visibility:hidden}
+@media(min-width:721px){ .nav-inner{gap:2rem} }
+.page-header h1{font-weight:300; font-size:clamp(2.1rem,4.5vw,2.7rem); letter-spacing:-.01em}
+.page-header p{font-size:.92rem; color:var(--ink)}
+.site-footer{background:#1c1c1d; color:#e8e8e8; font-size:.78rem; text-align:center; padding:.75rem 0; margin-top:3rem; border:0}
+.site-footer .wrap{padding:0 24px}
+.site-footer a{color:#fff; text-decoration:none}
+.site-footer a:hover{text-decoration:underline}
+/* dated lists: bold grey date like Robert's news list */
+.dated > li{border-bottom:0; padding:9px 0}
+.dated time{color:var(--muted); font-weight:600}
+@media(max-width:720px){ .brand-home{visibility:visible} }
+/* reading progress bar, fixed just under the sticky menu */
+.progress{position:fixed; top:62px; left:0; right:0; height:4px; z-index:19; pointer-events:none}
+.progress span{display:block; height:100%; width:0; background:var(--accent); transition:width .08s linear}
+@media(max-width:620px){ .progress{top:56px} }

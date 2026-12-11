@@ -74,3 +74,50 @@
 .proceedings .cite-venue .flag{margin-left:.2rem; vertical-align:1px}
 
 .section ul + h3.sub, .section ul + .sub{margin-top:1.8rem}
+
+/* ---- Research page, al-folio style (2026-12) ---- */
+.rs{padding:1.4rem 0 1rem}
+.rs > h2{font-size:1.85rem; font-weight:400; margin:1rem 0 .6rem}
+.group-label, .year-label{font-size:2rem; font-weight:300; color:#d4d8d7; text-align:right; margin:1.2rem 0 1rem;
+  padding-bottom:.1rem; border-bottom:1px solid var(--line); line-height:1.1; letter-spacing:0; font-family:var(--sans); text-transform:lowercase}
+.year-label{text-transform:none}
+/* project cards */
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:20px}
+.card{border:1px solid var(--line); border-radius:12px; padding:1.1rem 1.2rem 1.2rem;
+  background:linear-gradient(180deg,#fff 0%,#f1f4f3 100%); box-shadow:0 6px 18px -10px rgba(20,24,26,.25)}
+.card-img{display:block; max-width:100%; margin:0 auto 1rem; border-radius:6px}
+.card h4{font-size:1.02rem; font-weight:600; line-height:1.3; margin:0 0 .35rem}
+.card-meta{font-size:.82rem; color:var(--accent-ink); margin:0 0 .5rem}
+.card-body{font-size:.88rem; color:var(--muted); line-height:1.55}
+.card-body p{margin:0}
+/* publication rows */
+.pub-tools{display:flex; flex-wrap:wrap; align-items:center; gap:.8rem 1.4rem; margin:.4rem 0 .4rem}
+#pub-filter{width:min(100%,350px); font:inherit; font-size:.95rem; padding:.55rem .8rem; border:1px solid #333; border-radius:6px}
+#pub-filter:focus{outline:2px solid var(--accent); outline-offset:1px; border-color:var(--accent)}
+.pub-toggle{font-size:.9rem; display:inline-flex; align-items:center; gap:.4rem; cursor:pointer}
+.pubs{list-style:none; margin:0; padding:0}
+.pub{display:grid; grid-template-columns:130px minmax(0,1fr); gap:24px; padding:12px 0 14px}
+.pub-thumb{display:flex; flex-direction:column; align-items:stretch; gap:6px}
+.pub-badge{background:var(--accent-ink); color:#fff; font-size:.72rem; font-weight:600; text-align:center;
+  padding:.12rem .3rem; border-radius:3px; line-height:1.4}
+.pub-thumb img{width:100%; border-radius:3px; box-shadow:0 2px 10px rgba(0,0,0,.18); background:#fff}
+.pub-title{display:block; color:var(--accent-ink); font-weight:500; line-height:1.4; text-decoration:none; margin-bottom:.15rem}
+.pub-title:hover{text-decoration:underline}
+.pub-auth, .pub-venue{font-size:.95rem; line-height:1.5}
+.pub-auth b{font-weight:500; text-decoration:underline; text-underline-offset:3px}
+.pub-auth .auth-full{display:none}
+.pub-auth.open .auth-full{display:inline}
+.pub-auth.open .auth-short{display:none}
+.more-auth{font:inherit; color:var(--muted); background:none; border:0; padding:0; cursor:pointer;
+  border-bottom:1px dashed var(--muted)}
+.pub-links{display:flex; flex-wrap:wrap; align-items:center; gap:.45rem; margin-top:.5rem}
+.pub-links .pill{background:#fff; border:1px solid #222; color:#222; border-radius:3px; font-size:.68rem; padding:.18rem .75rem}
+.pub-links .pill:hover{background:var(--accent-ink); border-color:var(--accent-ink); color:#fff}
+.pub-links .pill-dl{background:#fff; border-color:#222; color:#222}
+.pub-links .pill .ic{display:none}
+@media(max-width:620px){
+  .pub{grid-template-columns:84px minmax(0,1fr); gap:14px}
+  .pub-badge{font-size:.62rem}
+  .group-label, .year-label{font-size:1.6rem}
+  .rs > h2{font-size:1.5rem}
+}

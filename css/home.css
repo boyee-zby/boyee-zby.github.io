@@ -56,3 +56,69 @@
 /* links inside Education (institute, supervisor) */
 .edu a{color:inherit; text-decoration:underline; text-decoration-color:rgba(12,95,82,.35); text-underline-offset:3px}
 .edu a:hover{color:var(--accent-ink); text-decoration-color:var(--accent)}
+
+/* ---- homepage header: name, role, profile links, round photo ---- */
+.hero{display:flex; align-items:center; justify-content:space-between; gap:2rem; padding:3rem 0 1.6rem}
+.hero h1{font-size:clamp(2.2rem,5vw,2.9rem); font-weight:600; letter-spacing:-.02em; line-height:1.05; margin:0 0 .7rem}
+.hero-role{margin:0 0 1rem; color:var(--muted); font-size:1rem; line-height:1.55}
+.hero-role a{color:var(--muted); text-decoration:underline; text-decoration-color:rgba(12,95,82,.3); text-underline-offset:3px}
+.hero-role a:hover{color:var(--accent-ink)}
+.hero-links{display:flex; flex-wrap:wrap; gap:.4rem 1.3rem; margin:0 0 .9rem; font-size:.94rem}
+.hero-links a{display:inline-flex; align-items:center; gap:.4rem; color:var(--ink); text-decoration:none}
+.hero-links a .ic{color:var(--accent)}
+.hero-links a:hover{color:var(--accent-ink)}
+.hero .gs-badges{vertical-align:0}
+.hero-photo{width:176px; height:176px; flex-shrink:0; border-radius:50%; object-fit:cover; object-position:center 20%;
+            box-shadow:var(--shadow); background:var(--surface)}
+
+/* ---- homepage body: prose with h2 sections ---- */
+.home-body{font-size:1.02rem; line-height:1.7}
+.home-body > p{margin:0 0 1rem}
+.home-body strong{font-weight:600}
+.home-body a{color:var(--accent-ink); text-decoration:underline; text-decoration-color:rgba(12,95,82,.3); text-underline-offset:3px}
+.home-body a:hover{text-decoration-color:var(--accent)}
+.home-body h2{font-size:1.55rem; font-weight:500; letter-spacing:-.01em; margin:2.4rem 0 .9rem}
+.home-body > ul{padding-left:1.15rem; margin:0 0 1rem}
+.home-body > ul > li{margin:0 0 .5rem}
+.home-body li::marker{color:var(--accent)}
+.home-body .news{margin-top:.2rem}
+.home-body .news-row{border-bottom:0; padding:8px 0}
+.home-body .news-row p{font-size:.97rem}
+.more{text-align:right; margin:.4rem 0 0 !important}
+.more a{text-decoration:none !important; font-weight:500}
+.research-list{padding-left:1.15rem; margin:0}
+.research-list li{margin:0 0 .55rem}
+.path{list-style:none; margin:0; padding:0}
+.path li{display:grid; grid-template-columns:150px 1fr; gap:18px; padding:8px 0}
+.path time{font-size:.88rem; color:var(--accent-ink); padding-top:.15rem}
+.path a{color:inherit !important}
+
+@media(max-width:620px){
+  .hero{flex-direction:column-reverse; align-items:flex-start; gap:1.2rem; padding:1.8rem 0 1rem}
+  .hero-photo{width:120px; height:120px}
+  .home-body{font-size:1rem}
+  .home-body h2{font-size:1.35rem; margin-top:2rem}
+  .path li{display:block; padding:10px 0}
+  .path time{display:block; font-size:.8rem; font-weight:500; padding:0}
+}
+.home-body > ul.news, .home-body > ul.path, .home-body > ul.research-list{padding-left:0}
+.home-body > ul.research-list{padding-left:1.15rem}
+
+/* ---- Robert style: news + headings + affiliations ---- */
+.news-row{border-bottom:0 !important; grid-template-columns:96px 1fr; padding:9px 0}
+.news-row time{font-family:var(--sans); font-weight:600; color:var(--muted); font-size:.92rem; padding-top:.05rem}
+.home-body h2{font-weight:400; font-size:1.85rem; margin:2.6rem 0 1rem}
+.affil{list-style:none; margin:0 0 1.2rem; padding:0}
+.affil li{display:grid; grid-template-columns:48px 1fr; gap:14px; align-items:start; padding:.45rem 0}
+.affil-logo{display:flex; justify-content:center; align-items:flex-start; padding-top:.2rem}
+.affil-logo img{max-width:46px; max-height:42px; object-fit:contain}
+.affil p{margin:0}
+.affil strong a{color:var(--ink) !important; text-decoration:none !important}
+.affil strong a:hover{color:var(--accent-ink) !important}
+@media(max-width:620px){
+  .news-row{display:block}
+  .news-row time{display:block; font-size:.84rem; margin-bottom:.1rem}
+  .home-body h2{font-size:1.5rem}
+  .affil li{grid-template-columns:38px 1fr; gap:10px}
+  .affil-logo img{max-width:36px; max-height:34px}
+}

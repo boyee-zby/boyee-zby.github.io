@@ -306,3 +306,9 @@ html[lang="zh-Hans"] body{line-height:1.75}
 .to-top:hover, .to-top:focus-visible{background:var(--accent)}
 @media(max-width:620px){ .to-top{right:16px; bottom:16px; width:40px; height:40px} }
 @media print{ .to-top{display:none} }
+
+/* mobile menu: white links on the green panel (the later desktop rule set them to ink) */
+@media(max-width:720px){
+  .nav-links a{color:#fff; font-weight:500}
+  .nav-links a.active, .nav-links a:hover{color:rgba(255,255,255,.75)}
+}

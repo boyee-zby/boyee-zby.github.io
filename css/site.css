@@ -312,3 +312,11 @@ html[lang="zh-Hans"] body{line-height:1.75}
   .nav-links a{color:#fff; font-weight:500}
   .nav-links a.active, .nav-links a:hover{color:rgba(255,255,255,.75)}
 }
+
+/* tablet / narrow desktop: keep the full menu on one line */
+@media(min-width:721px) and (max-width:1000px){
+  .nav-inner{gap:1rem}
+  .brand{white-space:nowrap}
+  .nav-links{gap:.7rem; font-size:.86rem}
+  .lang-sw{padding-left:.6rem}
+}

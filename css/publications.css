@@ -210,3 +210,28 @@ a.pcard:hover .pcard-more{text-decoration-color:currentColor}
 .jm-q3{background:#fbefe2; color:#9a5a1c}
 .jm-q4{background:#f3eaea; color:#8a4a4a}
 .jm-note{font-size:.8rem; color:var(--muted); margin:1rem 0 0}
+
+/* ---- PhD Notes / 成长手记 ---- */
+.notes-list{list-style:none; margin:0; padding:0}
+.notes-list li{padding:1.4rem 0; border-top:1px solid var(--line)}
+.notes-list li:first-child{border-top:0; padding-top:.4rem}
+.notes-list h2{font-size:1.3rem; font-weight:500; margin:.25rem 0 .4rem; line-height:1.4}
+.notes-list h2 a{color:var(--ink); text-decoration:none}
+.notes-list h2 a:hover{color:var(--accent-ink)}
+.note-sum{margin:0; color:var(--muted); line-height:1.65}
+.note-meta{font-size:.85rem; color:var(--muted); margin:0}
+.note-meta i{font-style:normal; margin:0 .45rem; opacity:.6}
+.note-draft{color:#b45309; font-weight:600}
+.note-head h1{font-weight:400; line-height:1.3}
+.note-head .note-meta{margin-top:.7rem}
+.note-body{max-width:44rem}
+.note-body h2{font-size:1.25rem; font-weight:500; margin:2rem 0 .7rem}
+.note-body h3{font-size:1.08rem; font-weight:600; margin:1.6rem 0 .5rem}
+.note-body blockquote{margin:1.2rem 0; padding:.2rem 1rem; border-left:3px solid var(--accent); color:var(--muted)}
+.note-body img{max-width:100%; border-radius:8px; margin:.6rem 0}
+.note-body ul, .note-body ol{padding-left:1.3rem; line-height:1.7}
+.note-nav{display:flex; justify-content:space-between; gap:1rem; margin:2.8rem 0 0; padding-top:1.2rem; border-top:1px solid var(--line)}
+.note-nav a{max-width:48%; text-decoration:none; color:var(--ink); font-size:.95rem; line-height:1.45}
+.note-nav a:hover{color:var(--accent-ink)}
+.note-nav a span{display:block; font-size:.8rem; color:var(--muted); margin-bottom:.2rem}
+.note-nav .newer{text-align:right; margin-left:auto}
